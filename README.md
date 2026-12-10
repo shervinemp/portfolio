@@ -58,13 +58,9 @@ Run `npm run build:blog` to generate individual post pages, tag pages, and updat
 
 ## resume
 
-`resume.pdf` is generated from `src/resume.html`:
+`resume.pdf` is exported from the CV template used for job applications and copied here.
 
-```bash
-python scripts/build_resume.py
-```
-
-The script renders with Chromium at A4 using the print stylesheet and warns if the content no longer fits on one page. Requires Playwright with Chromium installed.
+`src/resume.html` and `scripts/build_resume.py` are the earlier design. Running the script overwrites `resume.pdf` with it.
 
 ## design
 
